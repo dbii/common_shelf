@@ -13,7 +13,7 @@ Built for the Relate by Neo4j Hackathon. Work on it began on 2026-11-29.
 You need Python 3 and the `relate` command, version 1.5.0, on your `PATH`. Nothing else: no packages, no API key, no Docker.
 
 ```sh
-git clone <repository URL> common_shelf
+git clone https://github.com/dbii/common_shelf.git
 cd common_shelf
 scripts/shelf shared 3
 ```
