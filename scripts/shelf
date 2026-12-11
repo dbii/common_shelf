@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Ask the shelf a question.
+
+  scripts/shelf sources               the sources and how much of each is captured
+  scripts/shelf shared [N]            works cited by N or more sources (default 2)
+  scripts/shelf couple A B            what two sources share
+  scripts/shelf path A B              how two sources or works are connected
+  scripts/shelf foundations [YEAR]    older works several sources rest on (default: before 1950)
+  scripts/shelf solo [SOURCE]         reading that no other captured source shares
+  scripts/shelf thin                  premises on one source, and how much their sources overlap
+
+A and B are note names such as dowd-1992. Add --json for JSON lines.
+Each command runs one file from queries/ against vault/. Needs the relate
+command (v1.5.0) and Python 3. SHELF_VAULT points it at another vault.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import textwrap
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VAULT = os.environ.get("SHELF_VAULT", os.path.join(ROOT, "vault"))
+RELATE = shutil.which("relate") or os.path.expanduser("~/.local/bin/relate")
+ENV = dict(os.environ, RELATE_TELEMETRY="0")
+
+
+def relate(args, script=None):
+    run = subprocess.run([RELATE, *args], input=script, text=True, capture_output=True, env=ENV)
+    if run.returncode:
+        sys.exit(f"relate failed:\n{run.stdout}{run.stderr}")
+    return run.stdout
+
+
+def query(text, params):
+    if not os.path.exists(RELATE):
+        sys.exit("The relate command is not installed. See README.md.")
+    if not os.path.isdir(os.path.join(VAULT, ".relate")):
+        # a fresh clone holds notes only; the first open must be a normal one
+        relate(["-d", VAULT, "--snapshot-format", "markdown", "RETURN 1 AS ready"])
+    args = ["query", "-d", VAULT, "--read-only", "--no-agent-mode", "--max-rows", "0", "--jsonl"]
+    for k, v in params.items():
+        args += ["--param", f"{k}={json.dumps(v)}"]
+    return [json.loads(line) for line in relate(args, text).splitlines() if line.strip()]
+
+
+def from_file(name, **params):
+    with open(os.path.join(ROOT, "queries", name + ".cypher"), encoding="utf-8") as fh:
+        return query(fh.read(), params)
+
+
+def known(name, labels):
+    rows = query(f"MATCH (n:{labels} {{name: $name}}) RETURN n.name AS name;", {"name": name})
+    if not rows:
+        have = query("MATCH (s:Source) RETURN s.name AS name ORDER BY name;", {})
+        sys.exit(f"No note named {name!r}. Sources: " + ", ".join(r["name"] for r in have))
+
+
+def show(rows):
+    for r in rows:
+        head, *rest = r.items()
+        print(textwrap.fill(str(head[1]), 100))
+        for k, v in rest:
+            if v is None or v == []:
+                continue
+            if isinstance(v, list) and k == "titles":
+                print(f"    {k}:")
+                for t in v:
+                    print(textwrap.fill(t, 100, initial_indent="      - ", subsequent_indent="        "))
+            else:
+                v = ", ".join(map(str, v)) if isinstance(v, list) else v
+                print(textwrap.fill(f"{k}: {v}", 100, initial_indent="    ", subsequent_indent="      "))
+        print()
+    print(f"{len(rows)} row{'s' if len(rows) != 1 else ''}")
+
+
+def number(text, least):
+    if not text.isdigit() or int(text) < least:
+        sys.exit(f"expected a whole number of at least {least}, not {text!r}")
+    return int(text)
+
+
+def main():
+    args = [a for a in sys.argv[1:] if a != "--json"]
+    cmd, rest = (args[0], args[1:]) if args else ("", [])
+    n = len(rest)
+    if cmd == "sources" and n == 0:
+        rows = query("MATCH (s:Source) OPTIONAL MATCH (s)-[:CITES|CITES_UNVERIFIED]->(w) "
+                     "WITH s, count(w) AS works RETURN s.name AS name, s.title AS title, s.year AS year, "
+                     "s.capture_method AS captured, s.complete AS complete, s.on_shelf AS on_shelf, "
+                     "works ORDER BY works DESC, name;", {})
+    elif cmd == "shared" and n <= 1:
+        rows = from_file("shared", n=number(rest[0] if rest else "2", 2))
+    elif cmd in ("couple", "path") and n == 2:
+        for name in rest:
+            known(name, "Source" if cmd == "couple" else "Source|Work")
+        if rest[0] == rest[1]:
+            sys.exit("Name two different notes.")
+        rows = from_file(cmd, a=rest[0], b=rest[1])
+    elif cmd == "foundations" and n <= 1:
+        rows = from_file("foundations", before=number(rest[0] if rest else "1950", 1))
+    elif cmd == "thin" and n == 0:
+        rows = from_file("thin")
+    elif cmd == "solo" and n == 0:
+        rows = from_file("solo")
+    elif cmd == "solo" and n == 1:
+        known(rest[0], "Source")
+        rows = from_file("solo_works", source=rest[0])
+    else:
+        sys.exit(__doc__)
+    if "--json" in sys.argv:
+        for r in rows:
+            print(json.dumps(r, ensure_ascii=False))
+    else:
+        show(rows)
+
+
+if __name__ == "__main__":
+    main()

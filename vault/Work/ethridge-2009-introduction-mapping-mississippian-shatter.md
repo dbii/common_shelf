@@ -1,0 +1,17 @@
+---
+type: Work
+first_year: 2009
+kind: chapter
+name: ethridge-2009-introduction-mapping-mississippian-shatter
+place: Lincoln
+primary: false
+publisher: University of Nebraska Press
+records: 1
+title: "Introduction: Mapping the Mississippian Shatter Zone"
+year: 2009
+BY:
+  - "[[Author/ethridge-robbie]]"
+IN:
+  - |-
+    [[Container/mapping-the-mississippian-shatter-zone-the-colonial-indian-slave-trade-and-regio]]
+---

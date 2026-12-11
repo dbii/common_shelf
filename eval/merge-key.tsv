@@ -1,0 +1,114 @@
+id_a	id_b	set	stratum	population	rule
+calloway-2006#0002	calloway-2006#0198	merged		63	surname and main title agree
+calloway-2006#0002	shelf#white-1991	merged		63	surname and main title agree
+calloway-2006#0015	dowd-1992#0075	merged		63	surname and full title agree
+calloway-2006#0061	calloway-2006#0218	near	loose	191	titles 0.67 similar
+calloway-2006#0074	calloway-2006#0168	merged		63	surname and full title agree
+calloway-2006#0074	calloway-2006#0199	merged		63	surname and full title agree
+calloway-2006#0103	calloway-2006#0230	near	close	35	titles 0.00 similar, surname in common
+calloway-2006#0107	calloway-2006#0206	merged		63	surname and full title agree
+calloway-2006#0133	shelf#dowd-2002	merged		63	surname and main title agree
+calloway-2006#0168	calloway-2006#0199	merged		63	surname and full title agree
+calloway-2006#0168	dowd-1992#0182	near	loose	191	titles 0.63 similar
+calloway-2006#0172	calloway-2006#0191	near	loose	191	titles 0.63 similar
+calloway-2006#0198	shelf#white-1991	merged		63	surname and main title agree
+calloway-2006#0199	dowd-1992#0182	near	loose	191	titles 0.63 similar
+calloway-2006#0218	dowd-1992#0009	merged		63	surname and main title agree
+calloway-2006#0219	calloway-2006#0228	near	close	35	titles 0.74 similar, surname in common
+calloway-2006#0226	dowd-1992#0035	merged		63	surname and main title agree
+calloway-2006#0230	calloway-2006#0231	near	close	35	titles 0.77 similar, surname in common
+calloway-2006#0238	dowd-1992#0037	merged		63	surname and full title agree
+calloway-2006#0255	dowd-1992#0012	merged		63	surname and full title agree
+calloway-2006#0297	white-1991#0042	near	loose	191	titles 0.61 similar
+calloway-2006#0300	dowd-1992#0039	merged		63	surname and full title agree
+calloway-2006#0309	white-1991#0050	merged		63	surname and main title agree
+dowd-1992#0008	dowd-1992#0094	merged		63	surname and full title agree
+dowd-1992#0008	white-1991#0018	merged		63	surname and full title agree
+dowd-1992#0013	dowd-1992#0144	merged		63	surname and main title agree
+dowd-1992#0017	dowd-1992#0132	merged		63	surname and full title agree
+dowd-1992#0023	white-1991#0008	merged		63	surname and full title agree
+dowd-1992#0024	white-1991#0010	merged		63	surname and full title agree
+dowd-1992#0026	white-1991#0016	merged		63	surname and main title agree
+dowd-1992#0032	white-1991#0038	merged		63	surname and full title agree
+dowd-1992#0034	white-1991#0009	merged		63	surname and main title agree
+dowd-1992#0036	white-1991#0024	merged		63	surname and main title agree
+dowd-1992#0044	dowd-1992#0206	merged		63	surname and full title agree
+dowd-1992#0048	dowd-1992#0152	merged		63	long title agrees exactly, a name is missing
+dowd-1992#0052	white-1991#0015	merged		63	surname and full title agree
+dowd-1992#0094	white-1991#0018	merged		63	surname and full title agree
+dowd-1992#0096	white-1991#0020	merged		63	surname and full title agree
+dowd-1992#0097	dowd-1992#0099	near	close	35	titles 0.79 similar, surname in common
+dowd-1992#0103	white-1991#0053	merged		63	surname and full title agree
+dowd-1992#0116	dowd-1992#0132	near	loose	191	titles 0.71 similar
+dowd-1992#0161	white-1991#0064	merged		63	surname and main title agree
+dowd-1992#0264	shelf#taylor-2010	near	loose	191	titles 0.79 similar
+ethridge-2010#0001	dowd-1992#0063	near	loose	191	titles 0.81 similar
+ethridge-2010#0046	ethridge-2010#0157	near	close	35	titles 0.95 similar
+ethridge-2010#0050	ethridge-2010#0246	near	loose	191	titles 0.72 similar
+ethridge-2010#0080	dowd-1992#0003	merged		63	surname and full title agree
+ethridge-2010#0093	ethridge-2010#0205	near	close	35	titles 0.00 similar, surname in common
+ethridge-2010#0099	furstenberg-2008#0031	merged		63	surname and full title agree
+ethridge-2010#0102	ethridge-2010#0383	near	loose	191	titles 0.60 similar
+ethridge-2010#0115	ethridge-2010#0350	near	close	35	titles 0.00 similar, surname in common
+ethridge-2010#0118	ethridge-2010#0202	near	close	35	titles 0.77 similar, surname in common
+ethridge-2010#0157	ethridge-2010#0222	near	close	35	titles 1.00 similar
+ethridge-2010#0165	calloway-2006#0222	merged		63	surname and full title agree
+ethridge-2010#0174	ethridge-2010#0416	near	loose	191	titles 0.68 similar
+ethridge-2010#0178	calloway-2006#0235	near	loose	191	titles 0.64 similar
+ethridge-2010#0195	ethridge-2010#0207	near	close	35	titles 1.00 similar, surname in common
+ethridge-2010#0199	dowd-1992#0058	merged		63	surname and full title agree
+ethridge-2010#0203	ethridge-2010#0205	near	close	35	titles 0.00 similar, surname in common
+ethridge-2010#0204	ethridge-2010#0205	near	close	35	titles 0.00 similar, surname in common
+ethridge-2010#0206	ethridge-2010#0400	near	loose	191	titles 0.64 similar
+ethridge-2010#0221	ethridge-2010#0231	near	close	35	titles 0.69 similar, surname in common
+ethridge-2010#0224	ethridge-2010#0231	near	close	35	titles 0.00 similar, surname in common
+ethridge-2010#0231	ethridge-2010#0353	near	loose	191	titles 0.68 similar
+ethridge-2010#0241	white-1991#0052	merged		63	surname and full title agree
+ethridge-2010#0265	ethridge-2010#0474	near	loose	191	titles 0.61 similar
+ethridge-2010#0268	ethridge-2010#0270	near	close	35	titles 0.70 similar, surname in common
+ethridge-2010#0268	ethridge-2010#0271	near	close	35	titles 0.63 similar, surname in common
+ethridge-2010#0270	ethridge-2010#0271	near	close	35	titles 0.80 similar, surname in common
+ethridge-2010#0304	ethridge-2010#0305	near	close	35	titles 0.66 similar, surname in common
+ethridge-2010#0306	calloway-2006#0226	merged		63	surname and main title agree
+ethridge-2010#0306	dowd-1992#0035	merged		63	surname and main title agree
+ethridge-2010#0310	white-1991#0034	near	loose	191	titles 0.62 similar
+ethridge-2010#0317	calloway-2006#0195	near	loose	191	titles 0.71 similar
+ethridge-2010#0331	ethridge-2010#0332	near	close	35	titles 0.62 similar, surname in common
+ethridge-2010#0342	white-1991#0062	merged		63	surname and full title agree
+ethridge-2010#0345	dowd-1992#0005	merged		63	surname and full title agree
+ethridge-2010#0386	calloway-2006#0230	near	close	35	titles 0.70 similar, surname in common
+ethridge-2010#0386	ethridge-2010#0387	merged		63	surname and main title agree
+ethridge-2010#0387	calloway-2006#0230	near	close	35	titles 0.75 similar, surname in common
+ethridge-2010#0412	ethridge-2010#0413	near	close	35	titles 0.70 similar, surname in common
+ethridge-2010#0434	white-1991#0044	near	loose	191	titles 0.62 similar
+ethridge-2010#0461	ethridge-2010#0463	near	close	35	titles 0.77 similar, surname in common
+ethridge-2010#0484	white-1991#0021	merged		63	surname and full title agree
+furstenberg-2008#0002	calloway-2006#0069	merged		63	surname and full title agree
+furstenberg-2008#0008	calloway-2006#0039	near	loose	191	titles 0.62 similar
+furstenberg-2008#0021	shelf#calloway-1995	merged		63	surname and main title agree
+furstenberg-2008#0022	calloway-2006#0255	merged		63	surname and full title agree
+furstenberg-2008#0022	dowd-1992#0012	merged		63	surname and full title agree
+furstenberg-2008#0023	shelf#calloway-2006	merged		63	surname and main title agree
+furstenberg-2008#0028	calloway-2006#0133	merged		63	surname and full title agree
+furstenberg-2008#0028	shelf#dowd-2002	merged		63	surname and main title agree
+furstenberg-2008#0032	calloway-2006#0245	merged		63	surname and full title agree
+furstenberg-2008#0046	calloway-2006#0160	merged		63	surname and full title agree
+furstenberg-2008#0054	calloway-2006#0319	merged		63	surname and full title agree
+furstenberg-2008#0057	calloway-2006#0020	merged		63	surname and main title agree
+furstenberg-2008#0061	calloway-2006#0214	near	loose	191	titles 0.81 similar
+furstenberg-2008#0061	dowd-1992#0017	merged		63	surname and full title agree
+furstenberg-2008#0061	dowd-1992#0132	merged		63	surname and full title agree
+furstenberg-2008#0064	shelf#richter-2001	merged		63	surname and main title agree
+furstenberg-2008#0073	calloway-2006#0041	near	loose	191	titles 0.63 similar
+furstenberg-2008#0076	calloway-2006#0095	merged		63	surname and full title agree
+furstenberg-2008#0079	calloway-2006#0054	merged		63	surname and full title agree
+furstenberg-2008#0079	dowd-1992#0262	near	loose	191	titles 0.63 similar
+furstenberg-2008#0081	dowd-1992#0190	merged		63	surname and main title agree
+furstenberg-2008#0082	calloway-2006#0002	merged		63	surname and full title agree
+furstenberg-2008#0082	calloway-2006#0198	merged		63	surname and main title agree
+furstenberg-2008#0082	shelf#white-1991	merged		63	surname and main title agree
+furstenberg-2008#0093	calloway-2006#0019	near	loose	191	titles 0.61 similar
+furstenberg-2008#0103	calloway-2006#0293	near	loose	191	titles 0.65 similar
+furstenberg-2008#0123	dowd-1992#0074	near	loose	191	titles 0.66 similar
+white-1991#0046	white-1991#0059	near	close	35	titles 0.76 similar, surname in common
+white-1991#0048	white-1991#0049	near	close	35	titles 0.68 similar, surname in common

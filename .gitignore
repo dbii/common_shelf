@@ -1,0 +1,23 @@
+# Source scans, PDFs and model output as received: never published
+/bibliographies/
+# OCR text, page images, intermediate files: never published
+/work/
+# Parser and model output, includes text copied from the sources: never published
+/data/
+# Planning documents: private
+/docs/internal/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+# Relate engine state and per-machine lock markers; the notes are the store
+vault/.relate/
+vault/.relate.lock
+vault/.relate.writer
+# Agent instructions: private, read by the developer agent only
+/CLAUDE.md
+
+# Obsidian settings for the vault (personal layout, not published)
+vault/.obsidian/
+# Relate writes its own log of changes here; not published
+vault/log.md
