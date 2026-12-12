@@ -88,7 +88,7 @@ The labels are written by the Cypher itself, so they appear however the queries 
 
 ## How this uses Relate, and why
 
-**Mode:** markdown vault, as the primary store. **Store:** [`vault/`](vault/). **Relate version:** 1.5.0.
+**Mode:** directory (a markdown vault in `vault/`), as the primary store. **Store:** [`vault/`](vault/). **Relate version:** 1.5.0.
 
 The vault is not an export. Relate wrote every note when the graph was built, and Relate reads the same notes back each time a query runs. The repository commits the notes only; Relate's engine state (`vault/.relate/`) is rebuilt from them on first open.
 
