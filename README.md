@@ -92,7 +92,7 @@ The labels are written by the Cypher itself, so they appear however the queries 
 
 The vault is not an export. Relate wrote every note when the graph was built, and Relate reads the same notes back each time a query runs. The repository commits the notes only; Relate's engine state (`vault/.relate/`) is rebuilt from them on first open.
 
-Why a vault: the graph is a reading list, and a reading list should be something a person can open, read and correct by hand. Each work is a short Markdown note with YAML frontmatter and `[[wikilinks]]` to the sources that cite it, its authors and the journal or volume it appeared in, so `vault/` can be read as a folder of linked notes and browsed in a notes application, and Cypher queries the same files. A corrected note is read at the next open. (We have checked that Relate reads hand-edited notes; we have not tested the vault in any particular notes application.)
+Why a vault: the graph is a reading list, and a reading list should be something a person can open, read and correct by hand. Each work is a short Markdown note with YAML frontmatter and `[[wikilinks]]` to the sources that cite it, its authors and the journal or volume it appeared in, so `vault/` can be read as a folder of linked notes and browsed in a notes application, and Cypher queries the same files. A corrected note is read at the next open. (We have checked that Relate reads hand-edited notes, and that the vault opens and browses as linked notes in Obsidian.)
 
 Design choices that follow from the vault:
 
